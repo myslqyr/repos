@@ -1,0 +1,4 @@
+[workspace]
+members = ["common", "bootloader", "kernel"]
+default-members = ["bootloader"]
+resolver = "2"
